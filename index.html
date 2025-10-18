@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>build-sandbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="follower"></div>
+
+  
+
+  <div id="Custom-menu">
+    <h1>....</h1>
+  </div>
+
+   <div id="Custom-menu2">
+    <p>Size-px</p>
+  </div>
+
+  
+  
+
+  <script>
+    const follower = document.getElementById('follower');
+    const Zonewithout = document.getElementById('Zone-without');
+    
+
+
+    document.addEventListener('mousemove', (e) => {
+
+
+
+
+      const btnMove1 = document.getElementById('Custom');
+      const mouseX = e.clientX;
+      const mouseY = e.clientY;
+      
+      follower.style.left = mouseX + 'px';
+      follower.style.top = mouseY + 'px';
+      follower.style.position = 'absolute';
+      follower.style.transform = 'translate(-50%, -50%)';
+      follower.style.transition = '0.1s ease-out';
+
+
+      document.body.addEventListener('keydown', (e) => {
+
+        if (e.key === 'w' || e.key === 'W') {
+          const title = document.querySelector('#Custom-menu h1');
+          const newBtn = follower.cloneNode(true);
+          const rect = follower.getBoundingClientRect();
+          const Titletwo = document.querySelector('#Custom-menu2 p');
+          newBtn.style.transform = 'translate(-50%, -50%)'
+          newBtn.style.position = 'absolute';
+          newBtn.style.border = '2px solid black';
+          document.body.appendChild(newBtn);
+
+          newBtn.addEventListener('mouseover', () => {
+
+            const title = document.querySelector('#Custom-menu h1');
+            title.textContent = 'build-part';
+            newBtn.style.opacity = '0.55';
+            Titletwo.textContent = 'wi-55px x he-55px'
+
+          });
+
+
+          newBtn.addEventListener('mouseout', () => {
+
+            const title = document.querySelector('#Custom-menu h1');
+          
+          
+            title.textContent = '....';
+
+            
+
+            newBtn.style.opacity = '0';
+
+            Titletwo.textContent = 'Size-px'
+
+          });
+          
+          
+          
+
+          
+          
+        }
+       
+
+      });
+    });    
+
+    
+   
+
+    
+  </script>   
+      
+  
+</body>
+</html>
