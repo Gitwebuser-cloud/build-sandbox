@@ -1,0 +1,91 @@
+#follower{
+
+  opacity: 0.75;
+  width: 50px;
+  height: 50px;
+  background-color: rgb(255, 255, 255);
+  border:2px solid black;
+  border-radius: 0px;
+
+
+  z-index: -1;
+
+ 
+}
+
+#Custom-menu2{
+
+  position: relative;
+
+  top: -115px;
+
+  right: -487px;
+
+  width: 600px;
+
+  background-color: white;
+
+  border-radius: 9px;
+
+  border: 2px solid black;
+
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+  
+
+}
+
+#Custom-menu{
+
+  position: relative;
+
+  top: -28px;
+
+  right: 6px;
+
+  width: 350px;
+
+  background-color: white;
+
+  border-radius: 9px;
+
+  border: 2px solid black;
+
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+  
+
+}
+
+body{
+
+  background-color: rgb(226, 216, 216);
+}
+
+#build-part{
+
+  
+
+  width: 55px;
+  height: 55px;
+  background-color: rebeccapurple;
+  border:4px solid black;
+
+  border-radius: 4px;
+}
+
+
+
+#Change-Color{
+
+  position: relative;
+
+  width: 75px;
+
+  height: 55px;
+
+  border: 2px solid black;
+
+  right: -1050px;
+}
+
